@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Opening App...</title></head>
+<body>
+<script>
+  var pkg = "com.yogi.teacher";
+  var play = "https://play.google.com/store/apps/details?id=" + pkg;
+  var intent = "intent://details?id=" + pkg +
+    "#Intent;scheme=market;package=com.android.vending;" +
+    "S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
+
+  if (/android/i.test(navigator.userAgent)) {
+    window.location.href = intent;
+  } else {
+    window.location.href = play;
+  }
+</script>
+<p>Redirecting... <a href="https://play.google.com/store/apps/details?id=com.yogi.teacher">Click here if not redirected</a></p>
+</body>
+</html>
